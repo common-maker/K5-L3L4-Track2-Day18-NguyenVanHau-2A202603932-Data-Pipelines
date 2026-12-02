@@ -1,14 +1,12 @@
 # Báo cáo cá nhân — Lab 18
 
-> **Lưu ý trước khi nộp:** Kiểm tra lại toàn bộ phần trình bày bằng lời văn của bạn, điền **Lớp** và cập nhật **Commit được nộp** sau khi `git commit` bài làm.
-
 ## 1. Thông tin
 
 - **Họ và tên:** Nguyễn Văn Hậu (`NguyenVanHau`)
 - **MSSV:** `2A202603932`
 - **Lớp:** `K5-L3/L4-Track2`
 - **Repo bài nộp:** `https://github.com/common-maker/K5-L3L4-Track2-Day18-NguyenVanHau-2A202603932-Data-Pipelines`
-- **Commit được nộp:** `<Cập nhật mã commit sau khi git commit, base hiện tại: a48b062>`
+- **Commit được nộp:** `5234bed` (commit ghi nhận mã nộp trong báo cáo ở commit kế tiếp)
 - **Python, hệ điều hành và phiên bản dependency thực tế:**
   - Python `3.11.9`
   - Hệ điều hành: `Windows-10-10.0.26200-SP0` (Windows)
